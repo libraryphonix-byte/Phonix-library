@@ -1,6 +1,6 @@
 // Phoenix Academy service worker: lets the library open without internet and keeps what students already opened.
 // The build replaces 20261203175533 so each new publish takes over cleanly.
-const VERSION = '20261211211510';
+const VERSION = '20261211213237';
 const SHELL = `lic-shell-${VERSION}`;
 const DATA = 'lic-data-v1'; // transcripts, quizzes, fonts, icons: kept across versions
 const PICS = 'lic-pictures-v1'; // story pictures from YouTube
