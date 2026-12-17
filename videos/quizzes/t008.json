@@ -1,0 +1,35 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "What colour are bananas?",
+   "options": [
+    "Red",
+    "Yellow",
+    "Blue",
+    "Green"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "How do bananas taste?",
+   "options": [
+    "Sweet and soft",
+    "Salty and hard",
+    "Sour and cold",
+    "Spicy and hot"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What do bananas give the child?",
+   "options": [
+    "Sleep",
+    "Toys",
+    "Energy",
+    "Homework"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "Where is the speaker going?",
+   "options": [
+    "To school",
+    "To the supermarket",
+    "To the park",
+    "To the doctor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the speaker take to carry the food?",
+   "options": [
+    "A bag",
+    "A box",
+    "A basket",
+    "A trolley"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does the speaker choose?",
+   "options": [
+    "Apples and a loaf of bread",
+    "Milk and eggs",
+    "Bananas and cheese",
+    "Rice and fish"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Where does the speaker pay?",
+   "options": [
+    "At home",
+    "At the cashier",
+    "Online",
+    "At the door"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What makes shopping easy?",
+   "options": [
+    "Going late",
+    "Making a list before leaving home",
+    "Shopping with friends",
+    "Buying everything"
+   ],
+   "answer": 1
+  }
+ ]
+}

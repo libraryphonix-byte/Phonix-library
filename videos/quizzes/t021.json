@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "What should you do when you're angry?",
+   "options": [
+    "Shout",
+    "Stay silent",
+    "Explain everything",
+    "Run away"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What should you not waste your time with?",
+   "options": [
+    "Explanations",
+    "Friends",
+    "Studying",
+    "Sleep"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What can sometimes help you cope with your emotions?",
+   "options": [
+    "Arguing",
+    "Silence",
+    "Crying loudly",
+    "Complaining"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "According to the video, people only hear…",
+   "options": [
+    "the truth",
+    "what they wanna hear",
+    "music",
+    "their teachers"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What should you accept, and what should you never accept?",
+   "options": [
+    "Accept disrespect, never accept criticism",
+    "Accept criticism, never accept disrespect",
+    "Accept nothing",
+    "Accept everything"
+   ],
+   "answer": 1
+  }
+ ]
+}

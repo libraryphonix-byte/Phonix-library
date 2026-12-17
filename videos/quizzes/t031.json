@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "Where are the boy and his mom?",
+   "options": [
+    "At school",
+    "At the park",
+    "In a toy shop",
+    "At home"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does the mom tell the boy to do?",
+   "options": [
+    "Pay for the toy",
+    "Put the toy back",
+    "Take two toys",
+    "Play with the toy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What did the mom buy the boy last week?",
+   "options": [
+    "Nothing",
+    "A new bike",
+    "Something",
+    "A book"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What happens if the boy stays on the floor?",
+   "options": [
+    "No treats for a week",
+    "No school for a week",
+    "No TV tonight",
+    "No dinner"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How does the boy feel at the end?",
+   "options": [
+    "Very happy",
+    "He agrees, but he is not happy",
+    "Excited",
+    "Sleepy"
+   ],
+   "answer": 1
+  }
+ ]
+}

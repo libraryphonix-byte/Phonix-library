@@ -1,0 +1,45 @@
+{
+ "language": "en",
+ "segments": [
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 1: You look sad! What's wrong?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 2: My best friend is moving away next month."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 1: Oh no! How long have you been friends?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 2: Since we were 6."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 1: You can call and send messages."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 2: Yes, and we can talk online, too. I'm having a goodbye picnic."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 1: That sounds really nice."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Girl 2: I hope we'll always be best friends."
+  }
+ ]
+}

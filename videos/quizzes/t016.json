@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "What does the boy want his mom to do?",
+   "options": [
+    "Cook breakfast",
+    "Put his clothes on for him",
+    "Read him a story",
+    "Buy him a toy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "How old is the boy?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Eight"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "When are they leaving?",
+   "options": [
+    "In 10 minutes",
+    "In one hour",
+    "Tomorrow",
+    "Right now"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happens if he stays in his pajamas?",
+   "options": [
+    "They go to the shop",
+    "They stay home and there is no playground",
+    "He gets a treat",
+    "Dad dresses him"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the mom say when he decides to dress himself?",
+   "options": [
+    "Hurry up",
+    "Good choice",
+    "Too late",
+    "Go to bed"
+   ],
+   "answer": 1
+  }
+ ]
+}

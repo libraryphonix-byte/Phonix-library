@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "What does the girl ask her mom about?",
+   "options": [
+    "Doing something she doesn't want to do",
+    "Buying new clothes",
+    "Going on a trip",
+    "Her homework"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does she sometimes agree with her friends?",
+   "options": [
+    "She is afraid they'll stop liking her",
+    "She likes all their ideas",
+    "Her teacher tells her to",
+    "She wants a prize"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does being a good friend NOT mean?",
+   "options": [
+    "Helping others",
+    "Saying yes to everything",
+    "Being kind",
+    "Listening"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What should real friends do?",
+   "options": [
+    "Get angry",
+    "Respect your choices",
+    "Decide for you",
+    "Ignore you"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does saying no mean, according to the mom?",
+   "options": [
+    "You are a bad friend",
+    "You respect yourself",
+    "You are rude",
+    "You are scared"
+   ],
+   "answer": 1
+  }
+ ]
+}

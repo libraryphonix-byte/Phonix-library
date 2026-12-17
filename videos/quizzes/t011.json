@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "What does the boy say he hates?",
+   "options": [
+    "Video games",
+    "Homework and school",
+    "His bag",
+    "Dinner"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the mom first ask him to do?",
+   "options": [
+    "Do his homework now",
+    "Pick up his bag and not yell",
+    "Go to bed",
+    "Call his teacher"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does the boy want to quit?",
+   "options": [
+    "It's too hard",
+    "He is sick",
+    "He wants to move",
+    "His friend left"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What can he do before homework?",
+   "options": [
+    "Sleep",
+    "Go outside alone",
+    "Play video games for 20 minutes",
+    "Watch a film"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What will they do after the 20 minutes?",
+   "options": [
+    "Go shopping",
+    "Sit down together and figure it out",
+    "Visit school",
+    "Have dinner out"
+   ],
+   "answer": 1
+  }
+ ]
+}

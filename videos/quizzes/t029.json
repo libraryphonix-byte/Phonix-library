@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "Why is the girl sad?",
+   "options": [
+    "She lost her bag",
+    "Her best friend is moving away",
+    "She failed a test",
+    "She is ill"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When is her friend moving?",
+   "options": [
+    "Tomorrow",
+    "Next week",
+    "Next month",
+    "Next year"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "How long have they been friends?",
+   "options": [
+    "Since they were 6",
+    "Since last year",
+    "For one month",
+    "Since they were babies"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How can they stay in touch?",
+   "options": [
+    "Only by letters",
+    "Call, send messages and talk online",
+    "They can't",
+    "Only on holidays"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is she planning?",
+   "options": [
+    "A birthday party",
+    "A goodbye picnic",
+    "A sleepover",
+    "A trip"
+   ],
+   "answer": 1
+  }
+ ]
+}

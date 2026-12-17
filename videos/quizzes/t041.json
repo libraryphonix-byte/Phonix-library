@@ -1,0 +1,55 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "q": "What is the girl's problem?",
+   "options": [
+    "She studies for hours and still forgets",
+    "She has no books",
+    "She doesn't like her teacher",
+    "She is always late"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How many study habits does the mom share?",
+   "options": [
+    "Three",
+    "Five",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What is better than waiting until the last minute?",
+   "options": [
+    "Studying a little regularly",
+    "Studying all night",
+    "Skipping homework",
+    "Asking a friend to do it"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the mom say about asking for help?",
+   "options": [
+    "It is weakness",
+    "It is how you learn",
+    "Never do it",
+    "Only ask your friends"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which rule is the most important?",
+   "options": [
+    "Get enough sleep",
+    "Take short breaks",
+    "Believe in yourself",
+    "Keep your notebooks organized"
+   ],
+   "answer": 2
+  }
+ ]
+}

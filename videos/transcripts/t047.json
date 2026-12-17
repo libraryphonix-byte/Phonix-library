@@ -1,0 +1,500 @@
+{
+ "language": "en",
+ "segments": [
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Good morning, ma'am. How can I help you?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Good morning. I saw your advertisement about a house for rent. Is it still available?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, absolutely. The house is still available. Are you looking for a house to rent?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, I am. I'm looking for a comfortable and peaceful place to live."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's great. Would you like to have a look inside?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, please. I'd like to see the house before making a decision."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Of course. Please come in. Let me show you around."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Thank you. The outside of the house looks quite nice."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "It's a well-maintained house in a quiet neighborhood."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's exactly what I'm looking for. Is this a two-bedroom house?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, it has two bedrooms, one living room, a kitchen, and two bathrooms."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's good. Are the bedrooms spacious?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes. Both bedrooms have enough space for a bed, a wardrobe, and other furniture."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's wonderful. Is there any natural light in the bedrooms?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes. Both bedrooms have large windows, so they get plenty of natural light."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's important to me. I don't like dark rooms."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I understand. Would you like to see the kitchen?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, certainly."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "This is the kitchen. It has cabinets, a sink, and enough space for a refrigerator, and a cooking stove."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "It looks nice. Is there a gas connection in the kitchen?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, the house has a gas connection."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Is the gas supply available throughout the day?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Usually, yes, but the supply schedule can sometimes vary depending on the area."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I see. That's good to know. What about the water supply?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "There's a regular water supply, and we also have an underground water tank."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's helpful. Is there a water pump as well?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, there's a water pump installed."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Excellent. What about the bathrooms? Are they in good condition?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes. Both bathrooms are clean and fully functional. The water taps and showers are working properly."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's good. I don't want to move into a house where I have to repair everything."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Don't worry. The house will be handed over in good condition."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Now, could you tell me how much the monthly rent is?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "The monthly rent is $700."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Okay. Is that the final price, or is it negotiable?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I'm open to a little negotiation."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Would you consider $500 per month?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's a little lower than I expected. How about $600?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That sounds reasonable. I think we can agree on that."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Great. So the monthly rent will be $600."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Thank you. Now, I'd like to ask about the security deposit."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Sure. I require a security deposit of $600."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "So that's one month's rent as a deposit?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, that's right."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Will I get my deposit back when I move out?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, as long as there's no unpaid rent, or damage beyond normal wear and tear."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's understandable. What about the advance rent?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Do I need to pay several months in advance?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "No. You only need to pay the first month's rent, and the security deposit before moving in."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Alright. Now, let's talk about the utility bills. Are electricity bills included in the rent?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "No. Electricity is paid separately."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I see. What about the gas bill?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "The gas bill is also separate."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "And what about water? Do I have to pay for that, too?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "No. Water is included in the rent."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's good. What about the Internet connection?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Internet service isn't included. You'll need to arrange your own connection."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's fine. I can take care of that."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Of course."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Do you have an idea of how much the electricity bill usually is?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "It depends on how much electricity you use. I can show you some previous bills."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That would be helpful. I just want to know what my monthly expenses might look like."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Absolutely. It's always good to understand all the costs before renting a house."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I agree. Now, who is responsible for repairs and maintenance?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I'll take care of major repairs, such as plumbing problems, roof leaks, and electrical issues."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's good. And what about small repairs?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Small, everyday replacements are usually the tenant's responsibility."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Alright. That's fair."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Do you have a car?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, I do. Is there a parking space available?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes. There's a private parking space in front of the house."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Wonderful. That's important to me."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I'm glad to hear that."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "One more thing. Is this a safe neighborhood?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes. It's a quiet and peaceful area. There's a grocery store, a pharmacy, and a bus stop nearby."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's lovely."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I prefer living somewhere close to basic facilities."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "You'll find everything you need nearby."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "How long is the rental agreement?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "The standard agreement is for one year."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Can I renew it after one year?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, of course. We can renew it if we both agree."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Will the rent increase after one year?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "If there's any increase, we'll discuss it before renewing the agreement."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's fair. How much notice should I give if I decide to move out?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "At least one month's written notice."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Alright. And when can I move in?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "The house is ready. You can move in as soon as we complete the agreement and payment."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "That's wonderful. I really like this house."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I'm glad to hear that. Would you like to rent it?"
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Yes, I would. But I'd like to read the rental agreement carefully before signing it."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Of course. I'll prepare everything in writing."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Thank you. I just want to make sure all the terms and conditions are clear."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Absolutely. I'll also give you a receipt for your payment."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Perfect. Thank you for being so helpful and honest."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "You're very welcome. I hope you'll enjoy living here."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "I'm sure I will. Thank you for showing me the house."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "My pleasure. Have a wonderful day."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "You too."
+  },
+  {
+   "start": -1,
+   "end": -1,
+   "text": "Goodbye."
+  }
+ ]
+}
