@@ -1,7 +1,7 @@
 {
   "marksUrl": "https://script.google.com/macros/s/AKfycbxvz27a1dFJ0jReEGFS_pWdbtlfkVsppNKBP1gj03_yz6j6I5yClZ1gin96cuZaIFmV/exec",
   "push": {
-    "enabled": false,
+    "enabled": true,
     "apiKey": "AIzaSyDs3RCXiNaL5o1gl5hYxnSv1LyEm2_IZe0",
     "projectId": "phonix-library",
     "messagingSenderId": "606166711230",
