@@ -8,5 +8,9 @@
     "appId": "1:606166711230:web:2412c076ba5b31eca1d7ef",
     "vapidKey": "BLIfMhUQTsNZaeUR-E-qXb8SqkcYY7BjrlLTka4jTdGJrjEUTLAusGLVlfHZeRH5bjtqx2MeVSJ_LZQk8WwpzUc"
   },
-  "journeyRestore": "2026-12-25"
+  "journeyRestore": "2026-12-25",
+  "contest": {
+    "joined": 0,
+    "goal": 50
+  }
 }
