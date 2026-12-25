@@ -1,5 +1,5 @@
 {
-  "marksUrl": "https://script.google.com/macros/s/AKfycbxvz27a1dFJ0jReEGFS_pWdbtlfkVsppNKBP1gj03_yz6j6I5yClZ1gin96cuZaIFmV/exec",
+  "marksUrl": "https://script.google.com/macros/s/AKfycbyaVdQWPLKug33jghZbAvEfZWF7y5PqWKDjA69WY0E6OPDNLZj0aYZe53zpLPX9N-OT/exec",
   "push": {
     "enabled": true,
     "apiKey": "AIzaSyDs3RCXiNaL5o1gl5hYxnSv1LyEm2_IZe0",
@@ -7,5 +7,6 @@
     "messagingSenderId": "606166711230",
     "appId": "1:606166711230:web:2412c076ba5b31eca1d7ef",
     "vapidKey": "BLIfMhUQTsNZaeUR-E-qXb8SqkcYY7BjrlLTka4jTdGJrjEUTLAusGLVlfHZeRH5bjtqx2MeVSJ_LZQk8WwpzUc"
-  }
+  },
+  "journeyRestore": "2026-12-25"
 }
